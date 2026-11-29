@@ -1,4 +1,4 @@
-# ec2l104-tcad
+# EC2l104-Tcad
 
 A collection of Sentaurus TCAD files relating to my work on the **EC2L104 – Introduction to EDA Tools** course at IIT Bhubaneswar.
 
