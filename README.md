@@ -1,7 +1,5 @@
 # EC2L104-Tcad
 
-A collection of Sentaurus TCAD files relating to my work on the **EC2L104 – Introduction to EDA Tools** course at IIT Bhubaneswar.
-
 The experiments involve building a 65 nm node STI n-MOSFET, studying its electrical behaviour, and post-processing the exported TCAD data using Python.
 
 ## Experiments
